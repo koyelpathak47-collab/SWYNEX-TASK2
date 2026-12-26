@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail
+T01,Normal input,Booking confirmed with valid service_id/name/duration_min/price/available_slot,Booking confirmed JSON displayed for SERVICE-0001,PASS
+T02,Missing or empty input,Actionable error list shown for empty required fields,Actionable errors shown on blank form submit,PASS
+T03,Constraint violation,Constraint error shown for duration_min <= 0 or invalid HH:MM slot,Actionable error shown for negative duration_min and invalid slot,PASS

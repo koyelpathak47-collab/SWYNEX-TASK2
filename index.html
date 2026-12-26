@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Service Booking Form</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Service Booking Form</h1>
+    <p class="subtitle">Synthetic practice data — validate booking inputs and view actionable errors.</p>
+
+    <form id="bookingForm" novalidate>
+      <label for="serviceSelect">Load Service (from Mock Input)</label>
+      <select id="serviceSelect">
+        <option value="">-- Choose a service --</option>
+      </select>
+
+      <label for="serviceId">service_id</label>
+      <input id="serviceId" name="service_id" type="text" placeholder="e.g., SERVICE-0001" />
+
+      <label for="name">name</label>
+      <input id="name" name="name" type="text" placeholder="e.g., Sample A" />
+
+      <label for="durationMin">duration_min</label>
+      <input id="durationMin" name="duration_min" type="number" placeholder="e.g., 84" />
+
+      <label for="price">price</label>
+      <input id="price" name="price" type="number" step="0.01" placeholder="e.g., 306" />
+
+      <label for="availableSlot">available_slot (HH:MM)</label>
+      <input id="availableSlot" name="available_slot" type="text" placeholder="e.g., 11:00" />
+
+      <div class="actions">
+        <button type="submit">Submit Booking</button>
+        <button type="button" id="clearBtn" class="secondary">Clear Form</button>
+      </div>
+    </form>
+
+    <div id="errors" class="errors" role="alert" hidden></div>
+    <div id="result" class="result" hidden></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

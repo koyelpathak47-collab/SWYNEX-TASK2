@@ -1,0 +1,2 @@
+# Swynex Task 2: Implement Booking Form
+Simulated service booking form using synthetic practice data (`service_id`, `name`, `duration_min`, `price`, `available_slot`) with client-side validation and actionable error messages.
